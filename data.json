@@ -1,10 +1,10 @@
 {
   "symbol": "GCZ6",
-  "future_price": 3763.39990234375,
-  "spot_price": 3720.52990234375,
+  "future_price": 3668.39990234375,
+  "spot_price": 3625.52990234375,
   "basis": 42.87,
   "basis_source": "implied-carry r=4.20%",
-  "updated_at": "2026-12-03 21:42 UTC",
+  "updated_at": "2026-12-04 11:11 UTC",
   "expiry_ct": "2026-11-24 13:30 CST",
   "dte": 54,
   "source": "GLD (scaled)",
@@ -63,7 +63,7 @@
     }
   ],
   "smc": {
-    "htf_bias": "Bearish (Premium / Flip Resistance Active)",
+    "htf_bias": "Bullish (Discount / Flip Support Active)",
     "supply_1": "3,793.60 - 3,803.60",
     "demand_1": "3,594.80 - 3,604.80",
     "flip_zone": "3,684.70 - 3,692.70",
