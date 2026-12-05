@@ -1,10 +1,10 @@
 {
   "symbol": "GCZ6",
-  "future_price": 3668.39990234375,
-  "spot_price": 3625.52990234375,
+  "future_price": 3820.10009765625,
+  "spot_price": 3777.23009765625,
   "basis": 42.87,
   "basis_source": "implied-carry r=4.20%",
-  "updated_at": "2026-12-04 11:11 UTC",
+  "updated_at": "2026-12-05 03:44 UTC",
   "expiry_ct": "2026-11-24 13:30 CST",
   "dte": 54,
   "source": "GLD (scaled)",
@@ -63,14 +63,14 @@
     }
   ],
   "smc": {
-    "htf_bias": "Bullish (Discount / Flip Support Active)",
+    "htf_bias": "Bearish (Premium / Flip Resistance Active)",
     "supply_1": "3,793.60 - 3,803.60",
     "demand_1": "3,594.80 - 3,604.80",
     "flip_zone": "3,684.70 - 3,692.70",
     "flip_desc": "อดีต Supply/Resistance ที่ถูกเบรกและพลิกมาเป็นแนวรับ @ 3,692.70",
     "current_phase": "Zone Swap / Retest Phase",
     "poi": "Order Block @ 3,607.80",
-    "mss_status": "Bearish MSS / Rejection",
+    "mss_status": "Bullish MSS Confirmed",
     "status_desc": "📍 วิเคราะห์ตามหลักการ Flip Zone (SRF / Swap Zone สำเร็จ)",
     "alert_btn": {
       "type": "wait",
