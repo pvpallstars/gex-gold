@@ -1,10 +1,10 @@
 {
   "symbol": "GCZ6",
-  "future_price": 3777.699951171875,
-  "spot_price": 3734.829951171875,
+  "future_price": 3793.39990234375,
+  "spot_price": 3750.52990234375,
   "basis": 42.87,
   "basis_source": "implied-carry r=4.20%",
-  "updated_at": "2026-12-09 06:58 UTC",
+  "updated_at": "2026-12-10 10:40 UTC",
   "expiry_ct": "2026-11-24 13:30 CST",
   "dte": 54,
   "source": "GLD (scaled)",
@@ -63,13 +63,13 @@
     }
   ],
   "smc": {
-    "htf_bias": "Bearish (Premium / Flip Resistance Active)",
-    "supply_1": "3,837.80 - 3,847.80",
-    "demand_1": "3,653.90 - 3,663.90",
-    "flip_zone": "3,805.90 - 3,813.90",
-    "flip_desc": "อดีต Supply/Resistance ที่ถูกเบรกและพลิกมาเป็นแนวรับ @ 3,813.90",
+    "htf_bias": "Bullish (Discount / Flip Support Active)",
+    "supply_1": "3,871.20 - 3,881.20",
+    "demand_1": "3,740.00 - 3,750.00",
+    "flip_zone": "3,815.10 - 3,823.10",
+    "flip_desc": "อดีต Supply/Resistance ที่ถูกเบรกและพลิกมาเป็นแนวรับ @ 3,823.10",
     "current_phase": "Zone Swap / Retest Phase",
-    "poi": "Order Block @ 3,666.90",
+    "poi": "Order Block @ 3,753.00",
     "mss_status": "Bearish MSS / Rejection",
     "status_desc": "📍 วิเคราะห์ตามหลักการ Flip Zone (SRF / Swap Zone สำเร็จ)",
     "alert_btn": {
