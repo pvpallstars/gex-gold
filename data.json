@@ -1,10 +1,10 @@
 {
   "symbol": "GCZ6",
-  "future_price": 3675.10009765625,
-  "spot_price": 3632.23009765625,
+  "future_price": 3638.39990234375,
+  "spot_price": 3595.52990234375,
   "basis": 42.87,
   "basis_source": "implied-carry r=4.20%",
-  "updated_at": "2026-12-19 01:31 UTC",
+  "updated_at": "2026-12-22 03:27 UTC",
   "expiry_ct": "2026-11-24 13:30 CST",
   "dte": 54,
   "source": "GLD (scaled)",
@@ -64,18 +64,18 @@
   ],
   "smc": {
     "htf_bias": "Bullish (Discount / Flip Support Active)",
-    "supply_1": "3,738.20 - 3,748.20",
-    "demand_1": "3,632.70 - 3,642.70",
-    "flip_zone": "3,731.70 - 3,739.70",
-    "flip_desc": "อดีต Supply/Resistance ที่ถูกเบรกและพลิกมาเป็นแนวรับ @ 3,739.70",
+    "supply_1": "3,729.10 - 3,739.10",
+    "demand_1": "3,629.40 - 3,639.40",
+    "flip_zone": "3,696.00 - 3,704.00",
+    "flip_desc": "อดีต Supply/Resistance ที่ถูกเบรกและพลิกมาเป็นแนวรับ @ 3,704.00",
     "current_phase": "Zone Swap / Retest Phase",
-    "poi": "Order Block @ 3,645.70",
+    "poi": "Order Block @ 3,642.40",
     "mss_status": "Bullish MSS Confirmed",
     "status_desc": "📍 วิเคราะห์ตามหลักการ Flip Zone (SRF / Swap Zone สำเร็จ)",
     "alert_btn": {
-      "type": "wait",
-      "text": "⏳ MONITORING FLIP & SWAP ZONES",
-      "class": "btn-wait"
+      "type": "buy",
+      "text": "🟢 PRICE AT DEMAND ZONE!",
+      "class": "btn-buy"
     }
   }
 }
