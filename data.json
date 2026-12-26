@@ -4,7 +4,7 @@
   "spot_price": 3601.930048828125,
   "basis": 42.87,
   "basis_source": "implied-carry r=4.20%",
-  "updated_at": "2026-12-25 02:43 UTC",
+  "updated_at": "2026-12-26 02:31 UTC",
   "expiry_ct": "2026-11-24 13:30 CST",
   "dte": 54,
   "source": "GLD (scaled)",
